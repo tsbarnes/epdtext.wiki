@@ -5,6 +5,7 @@ Your settings for `epdtext` are stored in `local_settings.py`. There's an exampl
 ## Settings
 
 * `DEBUG` - set to True to enable debug messages (default: False)
+* `DRIVER` - which `waveshare_epd` driver to use (default: "epd2in7b")
 * `LOGFILE` - file path to save the logs to a file, set to None to disable (default: None)
 * `LOGO` - path to the logo displayed on the `uptime` screen (default: "/home/pi/epdtext/logo.png")
 * `FONT` - path to a TTF font file to use (default: "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf")
